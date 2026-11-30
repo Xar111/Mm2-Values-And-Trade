@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:28:11.243Z",
+  "updated": "2026-11-30T08:12:43.824Z",
   "source": "RBLXValue (blend of MM2Values and Supreme Values)",
   "credit": "Data from rblxvalue.com",
   "sample": false,
@@ -930,15 +930,15 @@
     },
     {
       "name": "Chroma Travelers Gun",
-      "value": 140000,
+      "value": 137500,
       "category": "chroma",
       "mm2values": 140000,
-      "supreme": 140000,
+      "supreme": 135000,
       "stability": "Stable",
       "demand": 7,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/chroma-travelers-gun-no-bg-resize.webp",
-      "prev": null,
-      "changedAt": null
+      "prev": 140000,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Bronze Gingerscythe",
@@ -1026,15 +1026,15 @@
     },
     {
       "name": "Chroma Evergun",
-      "value": 56500,
+      "value": 57000,
       "category": "chroma",
       "mm2values": 56000,
-      "supreme": 57000,
+      "supreme": 58000,
       "stability": "Doing Well",
       "demand": 7,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/Chroma_Evergun-resize.webp",
-      "prev": 54500,
-      "changedAt": "2026-11-28T07:43:03.009Z"
+      "prev": 56500,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Blue Minty",
@@ -1095,6 +1095,18 @@
       "image": "https://cdn.un6107617.dev/rblxvalue/items/red/blue/BlueCandyUpdated-resize.webp",
       "prev": null,
       "changedAt": null
+    },
+    {
+      "name": "Chroma Evergreen",
+      "value": 45500,
+      "category": "chroma",
+      "mm2values": 45000,
+      "supreme": 46000,
+      "stability": "Doing Well",
+      "demand": 7,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/Chroma_Evergreen-resize.webp",
+      "prev": 45000,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Blue Gingerscope",
@@ -1179,18 +1191,6 @@
       "image": "https://cdn.un6107617.dev/rblxvalue/items/red/blue/IcebreakerRedUpdated-resize.webp",
       "prev": null,
       "changedAt": null
-    },
-    {
-      "name": "Chroma Evergreen",
-      "value": 45000,
-      "category": "chroma",
-      "mm2values": 45000,
-      "supreme": 45000,
-      "stability": "Doing Well",
-      "demand": 7,
-      "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/Chroma_Evergreen-resize.webp",
-      "prev": 43500,
-      "changedAt": "2026-11-28T07:43:03.009Z"
     },
     {
       "name": "Blue Synthwave",
@@ -1278,63 +1278,63 @@
     },
     {
       "name": "Chroma Bauble",
-      "value": 32000,
+      "value": 32500,
       "category": "chroma",
       "mm2values": 32000,
-      "supreme": 32000,
+      "supreme": 33000,
       "stability": "Doing Well",
       "demand": 7,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/Chroma_Bauble-resize.webp",
-      "prev": 31000,
-      "changedAt": "2026-11-28T07:43:03.009Z"
+      "prev": 32000,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Chroma Constellation",
-      "value": 27875,
+      "value": 28125,
       "category": "chroma",
       "mm2values": 27750,
-      "supreme": 28000,
+      "supreme": 28500,
       "stability": "Doing Well",
       "demand": 6,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/2024ConstellationChroma-resize.webp",
-      "prev": 26750,
-      "changedAt": "2026-11-28T07:43:03.009Z"
+      "prev": 27875,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Chroma Vampires Gun",
-      "value": 22500,
+      "value": 22250,
       "category": "chroma",
       "mm2values": 22000,
-      "supreme": 23000,
+      "supreme": 22500,
       "stability": "Underpaid For",
       "demand": 6,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/Chroma_Vampires_Gun-resize.webp",
-      "prev": 23250,
-      "changedAt": "2026-11-28T07:43:03.009Z"
+      "prev": 22500,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Chroma Alienbeam",
-      "value": 18875,
+      "value": 19125,
       "category": "chroma",
       "mm2values": 18750,
-      "supreme": 19000,
+      "supreme": 19500,
       "stability": "Doing Well",
       "demand": 6,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/Chroma_Alienbeam-resize.webp",
-      "prev": 18500,
-      "changedAt": "2026-11-28T07:43:03.009Z"
+      "prev": 18875,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Gingerscope",
-      "value": 16000,
+      "value": 16125,
       "category": "ancient",
       "mm2values": 16000,
-      "supreme": 16000,
+      "supreme": 16250,
       "stability": "Stable",
       "demand": 5,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/ancient/Gingerscope-resize.webp",
-      "prev": 15875,
-      "changedAt": "2026-11-07T05:55:23.886Z"
+      "prev": 16000,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Chroma Raygun",
@@ -1385,6 +1385,18 @@
       "changedAt": "2026-11-18T20:28:07.490Z"
     },
     {
+      "name": "Chroma Emberscythe",
+      "value": 6000,
+      "category": "chroma",
+      "mm2values": 5250,
+      "supreme": 6750,
+      "stability": "Fluctuating",
+      "demand": 5,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/Chroma_Emberscythe_Knife_2026-resize.webp",
+      "prev": 5500,
+      "changedAt": "2026-11-30T08:12:43.824Z"
+    },
+    {
       "name": "Chroma Sunset",
       "value": 5500,
       "category": "chroma",
@@ -1407,18 +1419,6 @@
       "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/Chroma_Blizzard-resize.webp",
       "prev": null,
       "changedAt": null
-    },
-    {
-      "name": "Chroma Emberscythe",
-      "value": 5500,
-      "category": "chroma",
-      "mm2values": 5250,
-      "supreme": 5750,
-      "stability": "Fluctuating",
-      "demand": 5,
-      "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/Chroma_Emberscythe_Knife_2026-resize.webp",
-      "prev": 5250,
-      "changedAt": "2026-11-28T07:43:03.009Z"
     },
     {
       "name": "Chroma Emberbow",
@@ -1458,15 +1458,15 @@
     },
     {
       "name": "Evergun",
-      "value": 3712.5,
+      "value": 3737.5,
       "category": "godly",
       "mm2values": 3725,
-      "supreme": 3700,
+      "supreme": 3750,
       "stability": "Overpaid For",
       "demand": 6,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/Evergun-resize.webp",
-      "prev": 3625,
-      "changedAt": "2026-11-28T07:43:03.009Z"
+      "prev": 3712.5,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Chroma Heart Wand",
@@ -1482,15 +1482,15 @@
     },
     {
       "name": "Evergreen",
-      "value": 3100,
+      "value": 3125,
       "category": "godly",
       "mm2values": 3050,
-      "supreme": 3150,
+      "supreme": 3200,
       "stability": "Overpaid For",
       "demand": 6,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/Evergreen-resize.webp",
-      "prev": 2962.5,
-      "changedAt": "2026-11-28T07:43:03.009Z"
+      "prev": 3100,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "SharkSeeker",
@@ -1518,15 +1518,15 @@
     },
     {
       "name": "Constellation",
-      "value": 2575,
+      "value": 2600,
       "category": "godly",
       "mm2values": 2550,
-      "supreme": 2600,
+      "supreme": 2650,
       "stability": "Doing Well",
       "demand": 6,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/2024Constellation-resize.webp",
-      "prev": 2512.5,
-      "changedAt": "2026-11-28T07:43:03.009Z"
+      "prev": 2575,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Chroma Snow Dagger",
@@ -1554,15 +1554,15 @@
     },
     {
       "name": "Celestial",
-      "value": 2137.5,
+      "value": 2162.5,
       "category": "ancient",
       "mm2values": 2150,
-      "supreme": 2125,
+      "supreme": 2175,
       "stability": "Overpaid For",
       "demand": 5,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/2024Celestial-resize.webp",
-      "prev": 2075,
-      "changedAt": "2026-11-28T07:43:03.009Z"
+      "prev": 2137.5,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Turkey",
@@ -1602,15 +1602,15 @@
     },
     {
       "name": "Chroma Ornament",
-      "value": 1812.5,
+      "value": 1825,
       "category": "chroma",
       "mm2values": 1800,
-      "supreme": 1825,
+      "supreme": 1850,
       "stability": "Stable",
       "demand": 3,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/Chroma_Ornament-resize.webp",
-      "prev": 1813,
-      "changedAt": "2026-11-04T23:38:38.008Z"
+      "prev": 1812.5,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Chroma Treat",
@@ -1625,18 +1625,6 @@
       "changedAt": "2026-11-23T07:31:55.325Z"
     },
     {
-      "name": "Vampire's Gun",
-      "value": 1762.5,
-      "category": "godly",
-      "mm2values": 1775,
-      "supreme": 1750,
-      "stability": "Stable",
-      "demand": 5,
-      "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/VampiresGun-resize.webp",
-      "prev": 1812.5,
-      "changedAt": "2026-11-28T07:43:03.009Z"
-    },
-    {
       "name": "Chroma Sweet",
       "value": 1725,
       "category": "chroma",
@@ -1647,6 +1635,18 @@
       "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/Chroma_Sweet-resize.webp",
       "prev": 1737.5,
       "changedAt": "2026-11-23T07:31:55.325Z"
+    },
+    {
+      "name": "Vampire's Gun",
+      "value": 1725,
+      "category": "godly",
+      "mm2values": 1775,
+      "supreme": 1675,
+      "stability": "Stable",
+      "demand": 5,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/VampiresGun-resize.webp",
+      "prev": 1762.5,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Chroma Embersickle",
@@ -1661,42 +1661,6 @@
       "changedAt": "2026-11-28T07:43:03.009Z"
     },
     {
-      "name": "Chroma Mortal",
-      "value": 1500,
-      "category": "chroma",
-      "mm2values": 1500,
-      "supreme": 1500,
-      "stability": "Stable",
-      "demand": 5,
-      "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/Chroma-Mortal.webp",
-      "prev": 1575,
-      "changedAt": "2026-11-28T07:43:03.009Z"
-    },
-    {
-      "name": "Chroma Immortal",
-      "value": 1500,
-      "category": "chroma",
-      "mm2values": 1500,
-      "supreme": 1500,
-      "stability": "Stable",
-      "demand": 5,
-      "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/Chroma-Immortal.webp",
-      "prev": 1575,
-      "changedAt": "2026-11-28T07:43:03.009Z"
-    },
-    {
-      "name": "Chroma Icecream",
-      "value": 1475,
-      "category": "chroma",
-      "mm2values": 1450,
-      "supreme": 1500,
-      "stability": "Underpaid For",
-      "demand": 5,
-      "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/chroma-ice-cream-resize.webp",
-      "prev": 1487.5,
-      "changedAt": "2026-11-28T07:43:03.009Z"
-    },
-    {
       "name": "Darkshot",
       "value": 1462.5,
       "category": "godly",
@@ -1707,6 +1671,42 @@
       "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/Darkshot-resize.webp",
       "prev": 1487.5,
       "changedAt": "2026-11-07T05:55:23.886Z"
+    },
+    {
+      "name": "Chroma Mortal",
+      "value": 1462.5,
+      "category": "chroma",
+      "mm2values": 1500,
+      "supreme": 1425,
+      "stability": "Stable",
+      "demand": 5,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/Chroma-Mortal.webp",
+      "prev": 1500,
+      "changedAt": "2026-11-30T08:12:43.824Z"
+    },
+    {
+      "name": "Chroma Immortal",
+      "value": 1462.5,
+      "category": "chroma",
+      "mm2values": 1500,
+      "supreme": 1425,
+      "stability": "Stable",
+      "demand": 5,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/Chroma-Immortal.webp",
+      "prev": 1500,
+      "changedAt": "2026-11-30T08:12:43.824Z"
+    },
+    {
+      "name": "Chroma Icecream",
+      "value": 1450,
+      "category": "chroma",
+      "mm2values": 1450,
+      "supreme": 1450,
+      "stability": "Underpaid For",
+      "demand": 5,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/chroma-ice-cream-resize.webp",
+      "prev": 1475,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Darksword",
@@ -1838,7 +1838,7 @@
       "demand": 4,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/SunsetKnife-resize.webp",
       "prev": 1.5,
-      "changedAt": "2026-11-29T20:28:11.243Z"
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Elf Pet (2019)",
@@ -1922,7 +1922,7 @@
       "demand": 4,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/RainbowGun-resize.webp",
       "prev": 3,
-      "changedAt": "2026-11-29T20:28:11.243Z"
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Flora",
@@ -1998,15 +1998,15 @@
     },
     {
       "name": "Harvester",
-      "value": 327.5,
+      "value": 332.5,
       "category": "ancient",
       "mm2values": 325,
-      "supreme": 330,
+      "supreme": 340,
       "stability": "Stable",
       "demand": 4,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/ancient/HarvesterUpdated-resize.webp",
-      "prev": 317.5,
-      "changedAt": "2026-11-28T07:43:03.009Z"
+      "prev": 327.5,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Snowstorm",
@@ -2033,6 +2033,18 @@
       "changedAt": "2026-11-28T07:43:03.009Z"
     },
     {
+      "name": "Icepiercer",
+      "value": 242.5,
+      "category": "ancient",
+      "mm2values": 235,
+      "supreme": 250,
+      "stability": "Stable",
+      "demand": 4,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/ancient/Icepiercer-resize.webp",
+      "prev": 237.5,
+      "changedAt": "2026-11-30T08:12:43.824Z"
+    },
+    {
       "name": "Ocean",
       "value": 240,
       "category": "godly",
@@ -2057,18 +2069,6 @@
       "changedAt": "2026-11-04T23:38:38.008Z"
     },
     {
-      "name": "Icepiercer",
-      "value": 237.5,
-      "category": "ancient",
-      "mm2values": 235,
-      "supreme": 240,
-      "stability": "Stable",
-      "demand": 4,
-      "image": "https://cdn.un6107617.dev/rblxvalue/items/ancient/Icepiercer-resize.webp",
-      "prev": 227.5,
-      "changedAt": "2026-11-28T07:43:03.009Z"
-    },
-    {
       "name": "Waves",
       "value": 235,
       "category": "godly",
@@ -2078,7 +2078,7 @@
       "demand": 4,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/Waves_knife-resize.webp",
       "prev": 2,
-      "changedAt": "2026-11-29T20:28:11.243Z"
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Flowerwood",
@@ -2166,27 +2166,27 @@
     },
     {
       "name": "Treat",
-      "value": 155,
+      "value": 157.5,
       "category": "godly",
       "mm2values": 155,
-      "supreme": 155,
+      "supreme": 160,
       "stability": "Stable",
       "demand": 3,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/Treat-resize.webp",
-      "prev": null,
-      "changedAt": null
+      "prev": 155,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Sweet",
-      "value": 150,
+      "value": 152.5,
       "category": "godly",
       "mm2values": 150,
-      "supreme": 150,
+      "supreme": 155,
       "stability": "Stable",
       "demand": 3,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/Sweet-resize.webp",
-      "prev": null,
-      "changedAt": null
+      "prev": 150,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Dogey",
@@ -2358,15 +2358,15 @@
     },
     {
       "name": "Candy",
-      "value": 102.5,
+      "value": 107.5,
       "category": "godly",
       "mm2values": 105,
-      "supreme": 100,
+      "supreme": 110,
       "stability": "Stable",
       "demand": 3,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/Candy_v2-resize.webp",
-      "prev": 97.5,
-      "changedAt": "2026-11-28T07:43:03.009Z"
+      "prev": 102.5,
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Gifts Knife 2019",
@@ -4250,7 +4250,7 @@
       "demand": 3,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/legendary/Golden-resize.webp",
       "prev": 4.5,
-      "changedAt": "2026-11-29T20:28:11.243Z"
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Shadow",
@@ -4262,7 +4262,7 @@
       "demand": 3,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/legendary/Shadow-resize.webp",
       "prev": 6.5,
-      "changedAt": "2026-11-29T20:28:11.243Z"
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Cowboy",
@@ -4274,7 +4274,7 @@
       "demand": 3,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/rare/Cowboy-resize.webp",
       "prev": 4,
-      "changedAt": "2026-11-29T20:28:11.243Z"
+      "changedAt": "2026-11-30T08:12:43.824Z"
     },
     {
       "name": "Laser Knife",
