@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:13:55.415Z",
+  "updated": "2026-12-20T04:54:51.384Z",
   "source": "RBLXValue (blend of MM2Values and Supreme Values)",
   "credit": "Data from rblxvalue.com",
   "sample": false,
@@ -1838,7 +1838,7 @@
       "demand": 4,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/SunsetKnife-resize.webp",
       "prev": 1.5,
-      "changedAt": "2026-12-19T21:13:55.415Z"
+      "changedAt": "2026-12-20T04:54:51.384Z"
     },
     {
       "name": "Elf Pet (2019)",
@@ -1922,7 +1922,7 @@
       "demand": 4,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/RainbowGun-resize.webp",
       "prev": 3,
-      "changedAt": "2026-12-19T21:13:55.415Z"
+      "changedAt": "2026-12-20T04:54:51.384Z"
     },
     {
       "name": "Flora",
@@ -2102,7 +2102,7 @@
       "demand": 3,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/Waves_knife-resize.webp",
       "prev": 2,
-      "changedAt": "2026-12-19T21:13:55.415Z"
+      "changedAt": "2026-12-20T04:54:51.384Z"
     },
     {
       "name": "Bats Knife 2018",
@@ -4250,7 +4250,7 @@
       "demand": 2,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/legendary/Golden-resize.webp",
       "prev": 4.5,
-      "changedAt": "2026-12-19T21:13:55.415Z"
+      "changedAt": "2026-12-20T04:54:51.384Z"
     },
     {
       "name": "Shadow",
@@ -4262,7 +4262,7 @@
       "demand": 2,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/legendary/Shadow-resize.webp",
       "prev": 6.5,
-      "changedAt": "2026-12-19T21:13:55.415Z"
+      "changedAt": "2026-12-20T04:54:51.384Z"
     },
     {
       "name": "Cowboy",
@@ -4274,7 +4274,7 @@
       "demand": 2,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/rare/Cowboy-resize.webp",
       "prev": 4,
-      "changedAt": "2026-12-19T21:13:55.415Z"
+      "changedAt": "2026-12-20T04:54:51.384Z"
     },
     {
       "name": "Laser Knife",
@@ -13093,6 +13093,150 @@
       "stability": null,
       "demand": null,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/common/Leaves_Knife_2023-resize.webp",
+      "prev": null,
+      "changedAt": null
+    },
+    {
+      "name": "Gingerspray",
+      "value": 0,
+      "category": "godly",
+      "mm2values": 0,
+      "supreme": 0,
+      "stability": "Stable",
+      "demand": 0,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/Gingerspray.webp",
+      "prev": null,
+      "changedAt": null
+    },
+    {
+      "name": "Cookiegun",
+      "value": 0,
+      "category": "godly",
+      "mm2values": 0,
+      "supreme": 0,
+      "stability": "Stable",
+      "demand": 0,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/cookiegun.webp",
+      "prev": null,
+      "changedAt": null
+    },
+    {
+      "name": "Lollipop",
+      "value": 0,
+      "category": "godly",
+      "mm2values": 0,
+      "supreme": 0,
+      "stability": "Stable",
+      "demand": 0,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/lollipop.webp",
+      "prev": null,
+      "changedAt": null
+    },
+    {
+      "name": "Frosting",
+      "value": 0,
+      "category": "godly",
+      "mm2values": 0,
+      "supreme": 0,
+      "stability": "Stable",
+      "demand": 0,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/Frosting.webp",
+      "prev": null,
+      "changedAt": null
+    },
+    {
+      "name": "Icing",
+      "value": 0,
+      "category": "godly",
+      "mm2values": 0,
+      "supreme": 0,
+      "stability": "Stable",
+      "demand": 0,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/Icing.webp",
+      "prev": null,
+      "changedAt": null
+    },
+    {
+      "name": "Peppermint Hammer",
+      "value": 0,
+      "category": "ancient",
+      "mm2values": 0,
+      "supreme": 0,
+      "stability": "Stable",
+      "demand": 0,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/ancient/Peppermint-hammer.webp",
+      "prev": null,
+      "changedAt": null
+    },
+    {
+      "name": "Chroma Peppermint Hammer",
+      "value": 0,
+      "category": "chroma",
+      "mm2values": 0,
+      "supreme": 0,
+      "stability": "Stable",
+      "demand": 0,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/chroma-peppermint-hammer.webp",
+      "prev": null,
+      "changedAt": null
+    },
+    {
+      "name": "Chroma Icing",
+      "value": 0,
+      "category": "chroma",
+      "mm2values": 0,
+      "supreme": 0,
+      "stability": "Stable",
+      "demand": 0,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/chroma-icing.webp",
+      "prev": null,
+      "changedAt": null
+    },
+    {
+      "name": "Chroma Frosting",
+      "value": 0,
+      "category": "chroma",
+      "mm2values": 0,
+      "supreme": 0,
+      "stability": "Stable",
+      "demand": 0,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/chroma-frosting.webp",
+      "prev": null,
+      "changedAt": null
+    },
+    {
+      "name": "Chroma Lollipop",
+      "value": 0,
+      "category": "chroma",
+      "mm2values": 0,
+      "supreme": 0,
+      "stability": "Stable",
+      "demand": 0,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/chroma-lollipop.webp",
+      "prev": null,
+      "changedAt": null
+    },
+    {
+      "name": "Chroma Gingerspray",
+      "value": 0,
+      "category": "chroma",
+      "mm2values": 0,
+      "supreme": 0,
+      "stability": "Stable",
+      "demand": 0,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/chroma-gingerspray.webp",
+      "prev": null,
+      "changedAt": null
+    },
+    {
+      "name": "Chroma Cookiegun",
+      "value": 0,
+      "category": "chroma",
+      "mm2values": 0,
+      "supreme": 0,
+      "stability": "Stable",
+      "demand": 0,
+      "image": "https://cdn.un6107617.dev/rblxvalue/items/chroma/chroma-cookiegun.webp",
       "prev": null,
       "changedAt": null
     }
