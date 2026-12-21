@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:32:42.014Z",
+  "updated": "2026-12-21T15:07:41.342Z",
   "source": "RBLXValue (blend of MM2Values and Supreme Values)",
   "credit": "Data from rblxvalue.com",
   "sample": false,
@@ -1898,7 +1898,7 @@
       "demand": 4,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/SunsetKnife-resize.webp",
       "prev": 1.5,
-      "changedAt": "2026-12-21T05:32:42.014Z"
+      "changedAt": "2026-12-21T15:07:41.342Z"
     },
     {
       "name": "Elf Pet (2019)",
@@ -2006,7 +2006,7 @@
       "demand": 4,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/RainbowGun-resize.webp",
       "prev": 3,
-      "changedAt": "2026-12-21T05:32:42.014Z"
+      "changedAt": "2026-12-21T15:07:41.342Z"
     },
     {
       "name": "Flora",
@@ -2210,7 +2210,7 @@
       "demand": 3,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/godly/Waves_knife-resize.webp",
       "prev": 2,
-      "changedAt": "2026-12-21T05:32:42.014Z"
+      "changedAt": "2026-12-21T15:07:41.342Z"
     },
     {
       "name": "Bats Knife 2018",
@@ -4358,7 +4358,7 @@
       "demand": 2,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/legendary/Golden-resize.webp",
       "prev": 4.5,
-      "changedAt": "2026-12-21T05:32:42.014Z"
+      "changedAt": "2026-12-21T15:07:41.342Z"
     },
     {
       "name": "Shadow",
@@ -4370,7 +4370,7 @@
       "demand": 2,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/legendary/Shadow-resize.webp",
       "prev": 6.5,
-      "changedAt": "2026-12-21T05:32:42.014Z"
+      "changedAt": "2026-12-21T15:07:41.342Z"
     },
     {
       "name": "Cowboy",
@@ -4382,7 +4382,7 @@
       "demand": 2,
       "image": "https://cdn.un6107617.dev/rblxvalue/items/rare/Cowboy-resize.webp",
       "prev": 4,
-      "changedAt": "2026-12-21T05:32:42.014Z"
+      "changedAt": "2026-12-21T15:07:41.342Z"
     },
     {
       "name": "Laser Knife",
